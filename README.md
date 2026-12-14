@@ -6,6 +6,12 @@ Desenvolvedor em formação, curto criar coisas que as pessoas usam de verdade: 
 - 🥋 Criando o **ATLEON**, sistema de gestão esportiva usado pela Academia Simei Lima
 - 🔐 Estudando **segurança de redes**
 
+### 🎓 Formação
+
+- 📐 **Matemática** — UFPA *(cursando)*
+- 💻 **Tecnologia da Informação (T.I.)** — IFPA
+- 🛠️ **Manutenção e Suporte em Informática** — EETEPA
+
 ### 🛠️ Tecnologias
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
