@@ -2,7 +2,6 @@
 
 Desenvolvedor em formação, curto criar coisas que as pessoas usam de verdade: de sistemas de gestão a homebrew para console.
 
-- 🎮 Desenvolvendo apps nativos para **PS4** em C
 - 🥋 Criando o **ATLEON**, sistema de gestão esportiva usado pela Academia Simei Lima
 - 🔐 Estudando **segurança de redes**
 
