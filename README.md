@@ -20,5 +20,5 @@ Desenvolvedor em formação, curto criar coisas que as pessoas usam de verdade: 
 | Projeto | Descrição |
 |---|---|
 | [**JS LAUNCHER**](https://github.com/jonatanscarvalho1-commits/js-launcher) | Launcher homebrew para PS4 em C, com 4 interfaces, fundos animados e biblioteca de apps |
-| **Academia Simei Lima** *(em breve)* | Sistema de gestão de atletas, modalidades e presença, com versão desktop para Windows |
+| **ATLEON** *(em breve)* | Sistema de gestão esportiva (atletas, modalidades, turmas e frequência) usado pela Academia Simei Lima, com versão desktop para Windows |
 | **Sentinela da Morte Security** *(em breve)* | Protótipo de interface de antivírus para Windows |
